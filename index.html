@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Game Awards 2025 Predictions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .category {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .category h2 {
+            margin-bottom: 5px;
+            color: #333;
+        }
+        .game {
+            margin: 5px 0;
+        }
+        .summary {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>The Game Awards 2025 Predictions</h1>
+
+    <div class="category">
+        <h2>Game of the Year</h2>
+        <div class="game"><input type="checkbox" id="goty1" name="goty" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="goty2" name="goty" value="Death Stranding 2: On the Beach"> Death Stranding 2: On the Beach</div>
+        <div class="game"><input type="checkbox" id="goty3" name="goty" value="Donkey Kong Bananza"> Donkey Kong Bananza</div>
+        <div class="game"><input type="checkbox" id="goty4" name="goty" value="Hades II"> Hades II</div>
+        <div class="game"><input type="checkbox" id="goty5" name="goty" value="Hollow Knight: Silksong"> Hollow Knight: Silksong</div>
+        <div class="game"><input type="checkbox" id="goty6" name="goty" value="Kingdom Come: Deliverance II"> Kingdom Come: Deliverance II</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Game Direction</h2>
+        <div class="game"><input type="checkbox" id="direction1" name="direction" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="direction2" name="direction" value="Death Stranding 2: On the Beach"> Death Stranding 2: On the Beach</div>
+        <div class="game"><input type="checkbox" id="direction3" name="direction" value="Ghost of Yōtei"> Ghost of Yōtei</div>
+        <div class="game"><input type="checkbox" id="direction4" name="direction" value="Hades II"> Hades II</div>
+        <div class="game"><input type="checkbox" id="direction5" name="direction" value="Split Fiction"> Split Fiction</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Narrative</h2>
+        <div class="game"><input type="checkbox" id="narrative1" name="narrative" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="narrative2" name="narrative" value="Death Stranding 2: On the Beach"> Death Stranding 2: On the Beach</div>
+        <div class="game"><input type="checkbox" id="narrative3" name="narrative" value="Ghost of Yōtei"> Ghost of Yōtei</div>
+        <div class="game"><input type="checkbox" id="narrative4" name="narrative" value="Kingdom Come: Deliverance II"> Kingdom Come: Deliverance II</div>
+        <div class="game"><input type="checkbox" id="narrative5" name="narrative" value="Silent Hill f"> Silent Hill f</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Art Direction</h2>
+        <div class="game"><input type="checkbox" id="art1" name="art" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="art2" name="art" value="Death Stranding 2: On the Beach"> Death Stranding 2: On the Beach</div>
+        <div class="game"><input type="checkbox" id="art3" name="art" value="Ghost of Yōtei"> Ghost of Yōtei</div>
+        <div class="game"><input type="checkbox" id="art4" name="art" value="Hades II"> Hades II</div>
+        <div class="game"><input type="checkbox" id="art5" name="art" value="Hollow Knight: Silksong"> Hollow Knight: Silksong</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Score and Music</h2>
+        <div class="game"><input type="checkbox" id="score1" name="score" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="score2" name="score" value="Death Stranding 2: On the Beach"> Death Stranding 2: On the Beach</div>
+        <div class="game"><input type="checkbox" id="score3" name="score" value="Ghost of Yōtei"> Ghost of Yōtei</div>
+        <div class="game"><input type="checkbox" id="score4" name="score" value="Hades II"> Hades II</div>
+        <div class="game"><input type="checkbox" id="score5" name="score" value="Hollow Knight: Silksong"> Hollow Knight: Silksong</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Audio Design</h2>
+        <div class="game"><input type="checkbox" id="audio1" name="audio" value="Battlefield 6"> Battlefield 6</div>
+        <div class="game"><input type="checkbox" id="audio2" name="audio" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="audio3" name="audio" value="Death Stranding 2: On the Beach"> Death Stranding 2: On the Beach</div>
+        <div class="game"><input type="checkbox" id="audio4" name="audio" value="Ghost of Yōtei"> Ghost of Yōtei</div>
+        <div class="game"><input type="checkbox" id="audio5" name="audio" value="Silent Hill f"> Silent Hill f</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Performance</h2>
+        <div class="game"><input type="checkbox" id="performance1" name="performance" value="Troy Baker as Indiana Jones"> Troy Baker as Indiana Jones</div>
+        <div class="game"><input type="checkbox" id="performance2" name="performance" value="Charlie Cox as Gustave"> Charlie Cox as Gustave</div>
+        <div class="game"><input type="checkbox" id="performance3" name="performance" value="Jennifer English as Maelle"> Jennifer English as Maelle</div>
+        <div class="game"><input type="checkbox" id="performance4" name="performance" value="Erika Ishii as Atsu"> Erika Ishii as Atsu</div>
+        <div class="game"><input type="checkbox" id="performance5" name="performance" value="Konatsu Kato as Hinako Shimizu"> Konatsu Kato as Hinako Shimizu</div>
+        <div class="game"><input type="checkbox" id="performance6" name="performance" value="Ben Starr as Verso"> Ben Starr as Verso</div>
+    </div>
+
+    <div class="category">
+        <h2>Games for Impact</h2>
+        <div class="game"><input type="checkbox" id="impact1" name="impact" value="Consume Me"> Consume Me</div>
+        <div class="game"><input type="checkbox" id="impact2" name="impact" value="Despelote"> Despelote</div>
+        <div class="game"><input type="checkbox" id="impact3" name="impact" value="Lost Records: Bloom & Rage"> Lost Records: Bloom & Rage</div>
+        <div class="game"><input type="checkbox" id="impact4" name="impact" value="South of Midnight"> South of Midnight</div>
+        <div class="game"><input type="checkbox" id="impact5" name="impact" value="Wanderstop"> Wanderstop</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Independent Game</h2>
+        <div class="game"><input type="checkbox" id="indie1" name="indie" value="Absolum"> Absolum</div>
+        <div class="game"><input type="checkbox" id="indie2" name="indie" value="Ball x Pit"> Ball x Pit</div>
+        <div class="game"><input type="checkbox" id="indie3" name="indie" value="Blue Prince"> Blue Prince</div>
+        <div class="game"><input type="checkbox" id="indie4" name="indie" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="indie5" name="indie" value="Hades II"> Hades II</div>
+        <div class="game"><input type="checkbox" id="indie6" name="indie" value="Hollow Knight: Silksong"> Hollow Knight: Silksong</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Debut Indie Game</h2>
+        <div class="game"><input type="checkbox" id="debut1" name="debut" value="Blue Prince"> Blue Prince</div>
+        <div class="game"><input type="checkbox" id="debut2" name="debut" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="debut3" name="debut" value="Despelote"> Despelote</div>
+        <div class="game"><input type="checkbox" id="debut4" name="debut" value="Dispatch"> Dispatch</div>
+        <div class="game"><input type="checkbox" id="debut5" name="debut" value="Megabonk"> Megabonk</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Ongoing Game</h2>
+        <div class="game"><input type="checkbox" id="ongoing1" name="ongoing" value="Final Fantasy XIV"> Final Fantasy XIV</div>
+        <div class="game"><input type="checkbox" id="ongoing2" name="ongoing" value="Fortnite"> Fortnite</div>
+        <div class="game"><input type="checkbox" id="ongoing3" name="ongoing" value="Helldivers II"> Helldivers II</div>
+        <div class="game"><input type="checkbox" id="ongoing4" name="ongoing" value="Marvel Rivals"> Marvel Rivals</div>
+        <div class="game"><input type="checkbox" id="ongoing5" name="ongoing" value="No Man's Sky"> No Man's Sky</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Community Support</h2>
+        <div class="game"><input type="checkbox" id="community1" name="community" value="Baldur's Gate 3"> Baldur's Gate 3</div>
+        <div class="game"><input type="checkbox" id="community2" name="community" value="Final Fantasy XIV: Dawntrail"> Final Fantasy XIV: Dawntrail</div>
+        <div class="game"><input type="checkbox" id="community3" name="community" value="Fortnite"> Fortnite</div>
+        <div class="game"><input type="checkbox" id="community4" name="community" value="Helldivers II"> Helldivers II</div>
+        <div class="game"><input type="checkbox" id="community5" name="community" value="No Man's Sky"> No Man's Sky</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Mobile Game</h2>
+        <div class="game"><input type="checkbox" id="mobile1" name="mobile" value="Destiny: Rising"> Destiny: Rising</div>
+        <div class="game"><input type="checkbox" id="mobile2" name="mobile" value="Persona 5: The Phantom X"> Persona 5: The Phantom X</div>
+        <div class="game"><input type="checkbox" id="mobile3" name="mobile" value="Sonic Rumble"> Sonic Rumble</div>
+        <div class="game"><input type="checkbox" id="mobile4" name="mobile" value="Umamusume: Pretty Derby"> Umamusume: Pretty Derby</div>
+        <div class="game"><input type="checkbox" id="mobile5" name="mobile" value="Wuthering Waves"> Wuthering Waves</div>
+    </div>
+
+    <div class="category">
+        <h2>Best VR / AR Game</h2>
+        <div class="game"><input type="checkbox" id="vr1" name="vr" value="Alien: Rogue Incursion"> Alien: Rogue Incursion</div>
+        <div class="game"><input type="checkbox" id="vr2" name="vr" value="Arken Age"> Arken Age</div>
+        <div class="game"><input type="checkbox" id="vr3" name="vr" value="Ghost Town"> Ghost Town</div>
+        <div class="game"><input type="checkbox" id="vr4" name="vr" value="Marvel's Deadpool VR"> Marvel's Deadpool VR</div>
+        <div class="game"><input type="checkbox" id="vr5" name="vr" value="The Midnight Walk"> The Midnight Walk</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Action Game</h2>
+        <div class="game"><input type="checkbox" id="action1" name="action" value="Battlefield 6"> Battlefield 6</div>
+        <div class="game"><input type="checkbox" id="action2" name="action" value="Doom: The Dark Ages"> Doom: The Dark Ages</div>
+        <div class="game"><input type="checkbox" id="action3" name="action" value="Hades II"> Hades II</div>
+        <div class="game"><input type="checkbox" id="action4" name="action" value="Ninja Gaiden 4"> Ninja Gaiden 4</div>
+        <div class="game"><input type="checkbox" id="action5" name="action" value="Shinobi: Art of Vengeance"> Shinobi: Art of Vengeance</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Action / Adventure Game</h2>
+        <div class="game"><input type="checkbox" id="adventure1" name="adventure" value="Death Stranding 2: On the Beach"> Death Stranding 2: On the Beach</div>
+        <div class="game"><input type="checkbox" id="adventure2" name="adventure" value="Ghost of Yōtei"> Ghost of Yōtei</div>
+        <div class="game"><input type="checkbox" id="adventure3" name="adventure" value="Hollow Knight: Silksong"> Hollow Knight: Silksong</div>
+        <div class="game"><input type="checkbox" id="adventure4" name="adventure" value="Indiana Jones and the Great Circle"> Indiana Jones and the Great Circle</div>
+        <div class="game"><input type="checkbox" id="adventure5" name="adventure" value="Split Fiction"> Split Fiction</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Role Playing Game</h2>
+        <div class="game"><input type="checkbox" id="rpg1" name="rpg" value="Avowed"> Avowed</div>
+        <div class="game"><input type="checkbox" id="rpg2" name="rpg" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="rpg3" name="rpg" value="Kingdom Come: Deliverance II"> Kingdom Come: Deliverance II</div>
+        <div class="game"><input type="checkbox" id="rpg4" name="rpg" value="Monster Hunter Wilds"> Monster Hunter Wilds</div>
+        <div class="game"><input type="checkbox" id="rpg5" name="rpg" value="The Outer Worlds 2"> The Outer Worlds 2</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Fighting Game</h2>
+        <div class="game"><input type="checkbox" id="fighting1" name="fighting" value="2XKO"> 2XKO</div>
+        <div class="game"><input type="checkbox" id="fighting2" name="fighting" value="Capcom Fighting Collection 2"> Capcom Fighting Collection 2</div>
+        <div class="game"><input type="checkbox" id="fighting3" name="fighting" value="Fatal Fury: City of the Wolves"> Fatal Fury: City of the Wolves</div>
+        <div class="game"><input type="checkbox" id="fighting4" name="fighting" value="Mortal Kombat: Legacy Kollection"> Mortal Kombat: Legacy Kollection</div>
+        <div class="game"><input type="checkbox" id="fighting5" name="fighting" value="Virtua Fighter 5 R.E.V.O. World Stage"> Virtua Fighter 5 R.E.V.O. World Stage</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Family Game</h2>
+        <div class="game"><input type="checkbox" id="family1" name="family" value="Donkey Kong Bananza"> Donkey Kong Bananza</div>
+        <div class="game"><input type="checkbox" id="family2" name="family" value="Lego Party"> Lego Party</div>
+        <div class="game"><input type="checkbox" id="family3" name="family" value="Lego Voyagers"> Lego Voyagers</div>
+        <div class="game"><input type="checkbox" id="family4" name="family" value="Mario Kart World"> Mario Kart World</div>
+        <div class="game"><input type="checkbox" id="family5" name="family" value="Sonic Racing: CrossWorlds"> Sonic Racing: CrossWorlds</div>
+        <div class="game"><input type="checkbox" id="family6" name="family" value="Split Fiction"> Split Fiction</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Sim / Strategy Game</h2>
+        <div class="game"><input type="checkbox" id="sim1" name="sim" value="The Alters"> The Alters</div>
+        <div class="game"><input type="checkbox" id="sim2" name="sim" value="Civilization VII"> Civilization VII</div>
+        <div class="game"><input type="checkbox" id="sim3" name="sim" value="Final Fantasy Tactics: The Ivalice Chronicles"> Final Fantasy Tactics: The Ivalice Chronicles</div>
+        <div class="game"><input type="checkbox" id="sim4" name="sim" value="Tempest Rising"> Tempest Rising</div>
+        <div class="game"><input type="checkbox" id="sim5" name="sim" value="Jurassic World Evolution 3"> Jurassic World Evolution 3</div>
+        <div class="game"><input type="checkbox" id="sim6" name="sim" value="Two Point Museum"> Two Point Museum</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Sports / Racing Game</h2>
+        <div class="game"><input type="checkbox" id="sports1" name="sports" value="EA Sports FC 26"> EA Sports FC 26</div>
+        <div class="game"><input type="checkbox" id="sports2" name="sports" value="F1 25"> F1 25</div>
+        <div class="game"><input type="checkbox" id="sports3" name="sports" value="Mario Kart World"> Mario Kart World</div>
+        <div class="game"><input type="checkbox" id="sports4" name="sports" value="Rematch"> Rematch</div>
+        <div class="game"><input type="checkbox" id="sports5" name="sports" value="Sonic Racing: CrossWorlds"> Sonic Racing: CrossWorlds</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Multiplayer Game</h2>
+        <div class="game"><input type="checkbox" id="multiplayer1" name="multiplayer" value="ARC Raiders"> ARC Raiders</div>
+        <div class="game"><input type="checkbox" id="multiplayer2" name="multiplayer" value="Battlefield 6"> Battlefield 6</div>
+        <div class="game"><input type="checkbox" id="multiplayer3" name="multiplayer" value="Elden Ring Nightreign"> Elden Ring Nightreign</div>
+        <div class="game"><input type="checkbox" id="multiplayer4" name="multiplayer" value="Peak"> Peak</div>
+        <div class="game"><input type="checkbox" id="multiplayer5" name="multiplayer" value="Split Fiction"> Split Fiction</div>
+    </div>
+
+    <div class="category">
+        <h2>Innovation in Accessibility</h2>
+        <div class="game"><input type="checkbox" id="accessibility1" name="accessibility" value="Assassin's Creed Shadows"> Assassin's Creed Shadows</div>
+        <div class="game"><input type="checkbox" id="accessibility2" name="accessibility" value="Atomfall"> Atomfall</div>
+        <div class="game"><input type="checkbox" id="accessibility3" name="accessibility" value="Doom: The Dark Ages"> Doom: The Dark Ages</div>
+        <div class="game"><input type="checkbox" id="accessibility4" name="accessibility" value="EA Sports FC 26"> EA Sports FC 26</div>
+        <div class="game"><input type="checkbox" id="accessibility5" name="accessibility" value="South of Midnight"> South of Midnight</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Adaptation</h2>
+        <div class="game"><input type="checkbox" id="adaptation1" name="adaptation" value="A Minecraft Movie"> A Minecraft Movie</div>
+        <div class="game"><input type="checkbox" id="adaptation2" name="adaptation" value="Devil May Cry"> Devil May Cry</div>
+        <div class="game"><input type="checkbox" id="adaptation3" name="adaptation" value="The Last of Us season 2"> The Last of Us season 2</div>
+        <div class="game"><input type="checkbox" id="adaptation4" name="adaptation" value="Splinter Cell: Deathwatch"> Splinter Cell: Deathwatch</div>
+        <div class="game"><input type="checkbox" id="adaptation5" name="adaptation" value="Until Dawn"> Until Dawn</div>
+    </div>
+
+    <div class="category">
+        <h2>Most Anticipated Game</h2>
+        <div class="game"><input type="checkbox" id="anticipated1" name="anticipated" value="007 First Light"> 007 First Light</div>
+        <div class="game"><input type="checkbox" id="anticipated2" name="anticipated" value="Grand Theft Auto VI"> Grand Theft Auto VI</div>
+        <div class="game"><input type="checkbox" id="anticipated3" name="anticipated" value="Marvel's Wolverine"> Marvel's Wolverine</div>
+        <div class="game"><input type="checkbox" id="anticipated4" name="anticipated" value="Resident Evil Requiem"> Resident Evil Requiem</div>
+        <div class="game"><input type="checkbox" id="anticipated5" name="anticipated" value="The Witcher IV"> The Witcher IV</div>
+    </div>
+
+    <div class="category">
+        <h2>Players' Voice</h2>
+        <div class="game"><input type="checkbox" id="players1" name="players" value="Clair Obscur: Expedition 33"> Clair Obscur: Expedition 33</div>
+        <div class="game"><input type="checkbox" id="players2" name="players" value="Dispatch"> Dispatch</div>
+        <div class="game"><input type="checkbox" id="players3" name="players" value="Genshin Impact"> Genshin Impact</div>
+        <div class="game"><input type="checkbox" id="players4" name="players" value="Hollow Knight: Silksong"> Hollow Knight: Silksong</div>
+        <div class="game"><input type="checkbox" id="players5" name="players" value="Wuthering Waves"> Wuthering Waves</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Esports Game</h2>
+        <div class="game"><input type="checkbox" id="esports1" name="esports" value="Counter-Strike 2"> Counter-Strike 2</div>
+        <div class="game"><input type="checkbox" id="esports2" name="esports" value="Dota 2"> Dota 2</div>
+        <div class="game"><input type="checkbox" id="esports3" name="esports" value="League of Legends"> League of Legends</div>
+        <div class="game"><input type="checkbox" id="esports4" name="esports" value="Mobile Legends: Bang Bang"> Mobile Legends: Bang Bang</div>
+        <div class="game"><input type="checkbox" id="esports5" name="esports" value="Valorant"> Valorant</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Esports Athlete</h2>
+        <div class="game"><input type="checkbox" id="athlete1" name="athlete" value="Brock 'brawk' Somerhalder"> Brock "brawk" Somerhalder</div>
+        <div class="game"><input type="checkbox" id="athlete2" name="athlete" value="Jung 'Chovy' Ji-hoon"> Jung "Chovy" Ji-hoon</div>
+        <div class="game"><input type="checkbox" id="athlete3" name="athlete" value="Jason 'f0rsakeN' Susanto"> Jason "f0rsakeN" Susanto</div>
+        <div class="game"><input type="checkbox" id="athlete4" name="athlete" value="Kakeru 'Kakeru' Watanabe"> Kakeru "Kakeru" Watanabe</div>
+        <div class="game"><input type="checkbox" id="athlete5" name="athlete" value="Saul 'MenaRD' Leonardo"> Saul "MenaRD" Leonardo</div>
+        <div class="game"><input type="checkbox" id="athlete6" name="athlete" value="Mathieu 'ZywOo' Herbaut"> Mathieu "ZywOo" Herbaut</div>
+    </div>
+
+    <div class="category">
+        <h2>Best Esports Team</h2>
+        <div class="game"><input type="checkbox" id="team1" name="team" value="Gen.G"> Gen.G</div>
+        <div class="game"><input type="checkbox" id="team2" name="team" value="NRG"> NRG</div>
+        <div class="game"><input type="checkbox" id="team3" name="team" value="Team Liquid PH"> Team Liquid PH</div>
+        <div class="game"><input type="checkbox" id="team4" name="team" value="Team Falcons"> Team Falcons</div>
+        <div class="game"><input type="checkbox" id="team5" name="team" value="Team Vitality"> Team Vitality</div>
+    </div>
+
+    <div class="category">
+        <h2>Content Creator of the Year</h2>
+        <div class="game"><input type="checkbox" id="creator1" name="creator" value="Caedrel"> Caedrel</div>
+        <div class="game"><input type="checkbox" id="creator2" name="creator" value="Kai Cenat"> Kai Cenat</div>
+        <div class="game"><input type="checkbox" id="creator3" name="creator" value="MoistCr1TiKaL"> MoistCr1TiKaL</div>
+        <div class="game"><input type="checkbox" id="creator4" name="creator" value="Sakura Miko"> Sakura Miko</div>
+        <div class="game"><input type="checkbox" id="creator5" name="creator" value="The Burnt Peanut"> The Burnt Peanut</div>
+    </div>
+
+    <button onclick="generateSummary()">Generate Summary</button>
+
+    <div class="summary" id="summary">
+        <h2>Your Predictions:</h2>
+        <p id="summaryText">Select your predictions above and click "Generate Summary".</p>
+    </div>
+
+    <script>
+        function generateSummary() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]:checked');
+            const summaryText = document.getElementById('summaryText');
+            let summary = [];
+
+            checkboxes.forEach(checkbox => {
+                const category = checkbox.closest('.category').querySelector('h2').textContent;
+                const game = checkbox.value;
+                summary.push(`${category}: ${game}`);
+            });
+
+            if (summary.length > 0) {
+                summaryText.innerHTML = summary.join('<br>');
+            } else {
+                summaryText.textContent = "No predictions selected.";
+            }
+        }
+    </script>
+</body>
+</html>
